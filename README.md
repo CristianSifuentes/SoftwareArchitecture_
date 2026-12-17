@@ -43,91 +43,84 @@ Repositorio para aprender Arquitectura de Software. Notas personales por clase.
 
 > _Mis notas:_
 
-* Alguien priorisa el costo vs (la seguridad y el criterio tecnico).
+**Idea clave:** muchas veces alguien prioriza el **costo** por encima de la **seguridad** y el **criterio técnico**, y esa decisión tiene consecuencias reales.
 
-* Abstraer la complejidad 
-* Negociar los supuestos con Shake holders 
-* Diseñamos para que no falle cuando mas importe 
+**El trabajo del arquitecto**
+- Abstraer la complejidad.
+- Negociar los supuestos con los *stakeholders*.
+- Diseñar para que el sistema **no falle cuando más importa**.
 
-agregamos ARCHITECTURE.md
-las personas deben leerlo para ver comoe sta estructirado el proyecto
+**`ARCHITECTURE.md`**
 
-* proposito del proyecto
-* mapa de los modulos
-* nombrar los conceptos mas imporantes
-* diagrama
-* riesgos
+Archivo en la raíz del repo que cualquier persona debe leer para entender cómo está estructurado el proyecto. Debe incluir:
 
-dejar la adicion al odigo
+1. Propósito del proyecto
+2. Mapa de los módulos
+3. Los conceptos más importantes, con nombre
+4. Diagrama
+5. Riesgos
+
+> 💡 Los detalles de implementación se dejan en el código, no en este documento.
 
 ### 2. IA en arquitectura: herramienta o amenaza
 
 > _Mis notas:_
 
-la iteligencia es una herramienta
+**Idea clave:** la inteligencia artificial es una **herramienta**. La arquitectura de software es una **meta-herramienta**: nos da acceso a otras herramientas para hacer mejor nuestro trabajo.
 
-* la arquitctura de sofware es una meta-herramienta, que nos da acceso a otras herramientas para hacer mejor nuestro trabajo.
+**Modelo de difusión de la innovación (Rogers)**
 
-modelo de inovacion de rogers
+| # | Grupo | Cómo adopta la tecnología |
+|---|---|---|
+| 1 | Innovadores | La adoptan aunque no esté completamente probada |
+| 2 | Visionarios | Entienden la tecnología y la usan para resolver problemas que hoy no tienen solución rápida |
+| — | **El abismo** (*chasm*) | Punto de **masa crítica**: si no hay suficiente gente usándola, la tecnología desaparece o es sustituida por otra |
+| 3 | Pragmáticos | Usan lo que ya está probado para los problemas que tienen |
+| 4 | Conservadores | La usan cuando alguien más ya la está usando |
+| 5 | Escépticos | Dudan de lo nuevo o esperan a que haya regulación |
 
-5 grupos
-1 inovadores (adoptar una tecnologia asi no este completamente probada)
-2 visionarios (entienden de tecnologia y la usan para solucionar problemas, a los que no le ven una solucion rapida en este instante )
-3 Vacio (masa critica, si uno hay suficiente gente usando esta tecnologia desaparece o es sustituida por otra)
-4 personas pragmaticas (usan las cosas que ya estan problemas para problemas que tienen )
-5 conservadores (usan la tecnolgia cuando alguien ya esta usandola)
-6 Exepticos (dudan con regulacion o con lo nuevo)
+> 📝 El "vacío" no es un grupo de personas: es la brecha entre visionarios y pragmáticos (Geoffrey Moore, *Crossing the Chasm*). Por eso son 5 grupos.
 
-Desarrollo de software
+**Cómo cambia el desarrollo de software con la IA**
+- Los ciclos se están acortando.
+- Se requiere mayor atención al detalle.
+- Nuevos patrones de desarrollo: formas estándar de incrustar IA.
+- Nuevos centros de costos.
+- ¿Nuevos estándares de calidad?
+  - **Más bajos:** se genera mucho código sin revisar.
+  - **Más altos:** queda más tiempo para revisar a detalle lo que se va a hacer.
 
-los ciclos se estan acortando
-mayor atención al detalle
-neuvos patrones de desarrollo
-   establecer formas estandares para incrustar AI
-nuevos centros de costos
-nuevos estandares de calidad?
-   mas bajos (se genera mucho codigo si revisar)
-   mas altos (mas tiempo para revisar a detalle lo que se va a hacer)
+**Conclusión:** la única salida es la **adaptación**: ser grandes arquitectos. *Los grandes diseños surgen de grandes diseñadores.*
 
+**Definición de arquitectura**
 
-la unica salida es la adaptacion 
-ser grandes arquitectos
+> "La estructura del sistema, compuesta por elementos de software, sus propiedades visibles y sus relaciones."
 
-los grandes diselos surgen de grandes diseñadores.
+El software es solo **un componente** de los sistemas. Las diferencias entre lo que hace la IA y lo que hace un arquitecto no son menores:
 
-Las diferencias no son menores;
-
-Arquitectura "La estructura del sistema, compuesta por elementos de software, sus propiedades visibles y sus relaciones".
-
-el sofware es solo un componente de los sitemas 
-
-Qiue hace un AI en un sistema.
-codigo
-Software (a veces)
------------------
-Arquitecto 
-Estructuras
-Propiedades
-Relaciones
-Comunicaciones
-Estrategia
-Codigo
-
+| Lo que hace la IA en un sistema | Lo que hace el arquitecto |
+|---|---|
+| Código | Estructuras |
+| Software (a veces) | Propiedades |
+| | Relaciones |
+| | Comunicaciones |
+| | Estrategia |
+| | Código |
 
 ### 3. Qué hace un arquitecto de software
 
 > _Mis notas:_
 
-4 tipos de tareas
+**4 tipos de tareas**
 
-Entender: El software como sistema
-Diseñar: Abstraciones, politicas, secuencias
-Convencer: Involucrar sistematicamente
-a los actores
-Intervenir: Codificar/Programar/Desarrollar/Solucionar (no se puede ser un arquitecto de software sin saber programar)
+| Tarea | En qué consiste |
+|---|---|
+| **Entender** | El software como sistema |
+| **Diseñar** | Abstracciones, políticas y secuencias |
+| **Convencer** | Involucrar sistemáticamente a los actores |
+| **Intervenir** | Codificar, programar, desarrollar, solucionar |
 
-pero no necesariamente se 
-debe ser el mejor programador
+> 💡 No se puede ser arquitecto de software sin saber programar, pero **no hace falta ser el mejor programador**.
 
 
 ### 4. Problemas esenciales vs incidentales en arquitectura de software
